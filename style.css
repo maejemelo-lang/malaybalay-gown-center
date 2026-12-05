@@ -417,7 +417,7 @@ img {
     inset: 0;
     background-image: linear-gradient(rgba(34, 12, 17, 0.58),
             rgba(34, 12, 17, 0.58)),
-        url("ballons.jpg");
+        url("ad.png");
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
