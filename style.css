@@ -154,7 +154,7 @@ img {
 .hero-image {
     position: absolute;
     inset: 0;
-    background-image: url("set9.jpeg");
+    background-image: url("homepage.png");
     background-size: cover;
     background-position: center 45%;
     animation: heroZoom 18s ease-in-out infinite alternate;
